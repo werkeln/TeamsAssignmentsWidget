@@ -77,7 +77,7 @@ Work falling due around the time you looked is left alone, since it may simply h
 
 ### For other apps
 
-Apps signed with this app's key, such as [Decrastination](https://github.com/ThomasWCode/Decrastination), can read the list without the widget, through a read-only content provider. The permission it needs, `com.teamsassignments.widget.permission.READ_ASSIGNMENTS`, is signature-level: Android grants it, without asking, to apps signed with the committed `app/debug.keystore`, and to no other app (`adb shell` included).
+Apps signed with this app's key, such as [Decrastination](https://github.com/werkeln/Decrastination), can read the list without the widget, through a read-only content provider. The permission it needs, `com.teamsassignments.widget.permission.READ_ASSIGNMENTS`, is signature-level: Android grants it, without asking, to apps signed with the committed `app/debug.keystore`, and to no other app (`adb shell` included).
 
 | URI or call | What it gives |
 |---|---|
